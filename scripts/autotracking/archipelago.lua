@@ -172,7 +172,7 @@ function onClear(slot_data)
     setFromSlotData("shuffle_small_keys","shuffle_small_keys")
     setFromSlotData("shuffle_boss_keys","shuffle_boss_keys")
     setFromSlotData("intro_checks","intro_checks")
-    setFromSlotData("curiostity_shop_trades","curiosity_shop_trades") --spelling mistake in apworld
+    setFromSlotData("curiosity_shop_trades","curiosity_shop_trades")
     setFromSlotData("shuffle_great_fairy_rewards","shuffle_great_fairy_rewards")
     setFromSlotData("shuffle_stray_fairies","shuffle_stray_fairies")
     setFromSlotData("required_stray_fairies","required_stray_fairies")

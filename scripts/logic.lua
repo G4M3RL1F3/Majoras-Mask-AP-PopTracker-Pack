@@ -66,7 +66,7 @@ function has_projectiles() -- was "projectiles"
 end
 
 function can_smack_hard() -- was "smack_hard"
-    return has("sword") or has("fiercedeity") or has("fairysword") or has("goron")
+    return has("sword") or has("fairysword") or has("goron")
 end
 
 function can_smack() -- was "smack"

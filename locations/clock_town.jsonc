@@ -232,12 +232,17 @@
           {
             "name": "Win Any Day",
             "chest_unopened_img": "images/characters/scrub_merchant.png",
-            "access_rules": ["deku"]
+            "access_rules": ["deku"],
+            "visibility_rules": [
+              "shuffle_minigames_single",
+              "shuffle_minigames_everything"
+            ]
           },
           {
             "name": "Win All Days",
             "chest_unopened_img": "images/characters/scrub_merchant.png",
-            "access_rules": ["deku"]
+            "access_rules": ["deku"],
+            "visibility_rules": ["shuffle_minigames_everything"]
           }
         ],
         "map_locations": [
@@ -402,6 +407,10 @@
               "normal_logic, bombs",
               "normal_logic, bombchu_bag",
               "normal_logic, deku, magic"
+            ],
+            "visibility_rules": [
+              "shuffle_minigames_single",
+              "shuffle_minigames_everything"
             ]
           },
           {
@@ -409,7 +418,8 @@
             "access_rules": [
               "easy_logic, bow, bombs, $baby_has_bombchus",
               "normal_logic, bow, bombs, bombchu_bag"
-            ]
+            ],
+            "visibility_rules": ["shuffle_minigames_everything"]
           }
         ],
         "map_locations": [
@@ -431,11 +441,16 @@
         "sections": [
           {
             "name": "Score 40-49 Points",
-            "access_rules": ["bow"]
+            "access_rules": ["bow"],
+            "visibility_rules": [
+              "shuffle_minigames_single",
+              "shuffle_minigames_everything"
+            ]
           },
           {
             "name": "Score Perfect 50 Points",
-            "access_rules": ["bow"]
+            "access_rules": ["bow"],
+            "visibility_rules": ["shuffle_minigames_everything"]
           }
         ],
         "map_locations": [

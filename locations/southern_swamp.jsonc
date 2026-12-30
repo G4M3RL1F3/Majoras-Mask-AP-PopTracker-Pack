@@ -46,11 +46,16 @@
         "sections": [
           {
             "name": "Score 2120 Points",
-            "access_rules": ["bow"]
+            "access_rules": ["bow"],
+            "visibility_rules": [
+              "shuffle_minigames_single",
+              "shuffle_minigames_everything"
+            ]
           },
           {
             "name": "Score 2180 Points",
-            "access_rules": ["bow"]
+            "access_rules": ["bow"],
+            "visibility_rules": ["shuffle_minigames_everything"]
           }
         ],
         "map_locations": [

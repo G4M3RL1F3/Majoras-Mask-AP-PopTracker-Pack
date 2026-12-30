@@ -84,6 +84,10 @@
             "access_rules": [
               "easy_logic, $baby_clear_greatbay",
               "normal_logic, $clear_greatbay"
+            ],
+            "visibility_rules": [
+              "shuffle_minigames_single",
+              "shuffle_minigames_everything"
             ]
           }
         ],

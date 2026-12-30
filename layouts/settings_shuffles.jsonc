@@ -51,6 +51,11 @@
                   {
                     "type": "item",
                     "max_width": 260,
+                    "item": "shuffle_minigames"
+                  },
+                  {
+                    "type": "item",
+                    "max_width": 260,
                     "item": "shuffle_spiderhouse_reward"
                   },
                   {

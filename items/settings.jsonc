@@ -139,6 +139,33 @@
       }
     ]
   },
+  {
+    "name": "Shuffle Minigames",
+    "type": "progressive",
+    "allow_disabled": false,
+    "initial_stage_idx": 1,
+    "stages": [
+      {
+        "name": "Disabled",
+        "img": "images/pack_settings/shuffles/shuffle_minigames_disabled.png",
+        "img_mods": "@disabled",
+        "codes": "shuffle_minigames_disabled, shuffle_minigames",
+        "inherit_codes": false
+      },
+      {
+        "name": "Single",
+        "img": "images/pack_settings/shuffles/shuffle_minigames_single.png",
+        "codes": "shuffle_minigames_single",
+        "inherit_codes": false
+      },
+      {
+        "name": "Everything",
+        "img": "images/pack_settings/shuffles/shuffle_minigames_everything.png",
+        "codes": "shuffle_minigames_everything",
+        "inherit_codes": false
+      }
+    ]
+  },
 
   //Sanities
   {

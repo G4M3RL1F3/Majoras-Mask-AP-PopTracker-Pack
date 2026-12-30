@@ -233,6 +233,17 @@
     ]
   },
   {
+    "name": "Maximum Shop Prices",
+    "type": "consumable",
+    "img": "images/pack_settings/sanities/maximum_shop_prices.png",
+    "codes": "maximum_shop_prices",
+    "min_quantity": 0,
+    "max_quantity": 500,
+    "initial_quantity": 300,
+    "overlay_font_size": 40,
+    "overlay_align": "center"
+  },
+  {
     "name": "Scrubsanity",
     "type": "toggle",
     "img": "images/pack_settings/sanities/scrubsanity_on.png",

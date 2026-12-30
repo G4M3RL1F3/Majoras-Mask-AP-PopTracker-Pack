@@ -30,6 +30,11 @@
                   {
                     "type": "item",
                     "max_width": 260,
+                    "item": "maximum_shop_prices"
+                  },
+                  {
+                    "type": "item",
+                    "max_width": 260,
                     "item": "scrubsanity"
                   }
                 ]

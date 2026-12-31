@@ -200,6 +200,17 @@
     "disabled_img": "images/pack_settings/shuffles/shuffle_zora_pot_game_off.png",
     "codes": "shuffle_zora_pot_game"
   },
+  {
+    "name": "Shuffle Beaver Race",
+    "type": "consumable",
+    "img": "images/pack_settings/shuffles/shuffle_beaver_race.png",
+    "codes": "shuffle_beaver_races",
+    "min_quantity": 0,
+    "max_quantity": 2,
+    "initial_quantity": 0,
+    "overlay_font_size": 40,
+    "overlay_align": "center"
+  },
 
   //Sanities
   {

@@ -272,12 +272,14 @@
           {
             "name": "Beaver Bros. Race 1",
             "chest_unopened_img": "images/icons/beaver_ring.png",
-            "access_rules": ["hookshot, zora"]
+            "access_rules": ["hookshot, zora"],
+            "visibility_rules": ["$has|shuffle_beaver_races|1"]
           },
           {
             "name": "Beaver Bros. Race 2",
             "chest_unopened_img": "images/icons/beaver_ring.png",
-            "access_rules": ["hookshot, zora"]
+            "access_rules": ["hookshot, zora"],
+            "visibility_rules": ["$has|shuffle_beaver_races|2"]
           }
         ],
         "map_locations": [

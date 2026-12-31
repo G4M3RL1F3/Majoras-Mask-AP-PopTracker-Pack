@@ -166,6 +166,33 @@
       }
     ]
   },
+  {
+    "name": "Shuffle Treasure Chest Game",
+    "type": "progressive",
+    "allow_disabled": false,
+    "initial_stage_idx": 1,
+    "stages": [
+      {
+        "name": "Disabled",
+        "img": "images/pack_settings/shuffles/shuffle_treasure_chest_game_disabled.png",
+        "img_mods": "@disabled",
+        "codes": "shuffle_treasure_chest_game_disabled, shuffle_treasure_chest_game",
+        "inherit_codes": false
+      },
+      {
+        "name": "Goron Only",
+        "img": "images/pack_settings/shuffles/shuffle_treasure_chest_game_goron_only.png",
+        "codes": "shuffle_treasure_chest_game_goron_only",
+        "inherit_codes": false
+      },
+      {
+        "name": "Everything",
+        "img": "images/pack_settings/shuffles/shuffle_treasure_chest_game_everything.png",
+        "codes": "shuffle_treasure_chest_game_everything",
+        "inherit_codes": false
+      }
+    ]
+  },
 
   //Sanities
   {

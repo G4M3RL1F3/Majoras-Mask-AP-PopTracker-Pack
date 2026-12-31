@@ -30,6 +30,11 @@
                   {
                     "type": "item",
                     "max_width": 260,
+                    "item": "shuffle_minigames"
+                  },
+                  {
+                    "type": "item",
+                    "max_width": 260,
                     "item": "shuffle_regional_maps"
                   },
                   {
@@ -51,7 +56,7 @@
                   {
                     "type": "item",
                     "max_width": 260,
-                    "item": "shuffle_minigames"
+                    "item": "shuffle_treasure_chest_game"
                   },
                   {
                     "type": "item",

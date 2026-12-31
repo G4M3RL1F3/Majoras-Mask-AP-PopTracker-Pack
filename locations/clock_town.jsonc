@@ -471,19 +471,26 @@
         "sections": [
           {
             "name": "Chest (Human)",
-            "access_rules": [""]
+            "access_rules": [""],
+            "visibility_rules": ["shuffle_treasure_chest_game_everything"]
           },
           {
             "name": "Chest (Deku)",
-            "access_rules": ["deku"]
+            "access_rules": ["deku"],
+            "visibility_rules": ["shuffle_treasure_chest_game_everything"]
           },
           {
             "name": "Chest (Goron)",
-            "access_rules": ["goron"]
+            "access_rules": ["goron"],
+            "visibility_rules": [
+              "shuffle_treasure_chest_game_goron_only",
+              "shuffle_treasure_chest_game_everything"
+            ]
           },
           {
             "name": "Chest (Zora)",
-            "access_rules": ["zora"]
+            "access_rules": ["zora"],
+            "visibility_rules": ["shuffle_treasure_chest_game_everything"]
           }
         ],
         "map_locations": [

@@ -350,12 +350,14 @@
           {
             "name": "Good Picture of Lulu",
             "chest_unopened_img": "images/characters/zora.png",
-            "access_rules": ["zora, pictobox"]
+            "access_rules": ["zora, pictobox"],
+            "visibility_rules": ["shuffle_picture_rewards_all_pictures"]
           },
           {
             "name": "Bad Picture of Lulu",
             "chest_unopened_img": "images/characters/zora.png",
-            "access_rules": ["zora, pictobox"]
+            "access_rules": ["zora, pictobox"],
+            "visibility_rules": ["shuffle_picture_rewards_all_pictures"]
           }
         ],
         "map_locations": [

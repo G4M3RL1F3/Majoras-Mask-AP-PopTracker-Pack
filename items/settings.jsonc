@@ -218,6 +218,33 @@
     "disabled_img": "images/pack_settings/shuffles/shuffle_lottery_off.png",
     "codes": "shuffle_lottery"
   },
+  {
+    "name": "Shuffle Picture Rewards",
+    "type": "progressive",
+    "allow_disabled": false,
+    "initial_stage_idx": 1,
+    "stages": [
+      {
+        "name": "Disabled",
+        "img": "images/pack_settings/shuffles/shuffle_picture_rewards_disabled.png",
+        "img_mods": "@disabled",
+        "codes": "shuffle_picture_rewards_disabled, shuffle_picture_rewards",
+        "inherit_codes": false
+      },
+      {
+        "name": "Winning Only",
+        "img": "images/pack_settings/shuffles/shuffle_picture_rewards_winning_only.png",
+        "codes": "shuffle_picture_rewards_winning_only",
+        "inherit_codes": false
+      },
+      {
+        "name": "All Pictures",
+        "img": "images/pack_settings/shuffles/shuffle_picture_rewards_all_pictures.png",
+        "codes": "shuffle_picture_rewards_all_pictures",
+        "inherit_codes": false
+      }
+    ]
+  },
 
   //Sanities
   {

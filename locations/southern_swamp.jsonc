@@ -148,6 +148,10 @@
             "access_rules": [
               "easy_logic, $baby_deku_palace, pictobox",
               "normal_logic, pictobox"
+            ],
+            "visibility_rules": [
+              "shuffle_picture_rewards_winning_only",
+              "shuffle_picture_rewards_all_pictures"
             ]
           },
           {
@@ -156,7 +160,8 @@
             "access_rules": [
               "easy_logic, $baby_deku_palace, pictobox",
               "normal_logic, pictobox"
-            ]
+            ],
+            "visibility_rules": ["shuffle_picture_rewards_all_pictures"]
           },
           {
             "name": "Okay Picture (Anything else)",
@@ -164,7 +169,8 @@
             "access_rules": [
               "easy_logic, $baby_deku_palace, pictobox",
               "normal_logic, pictobox"
-            ]
+            ],
+            "visibility_rules": ["shuffle_picture_rewards_all_pictures"]
           }
         ],
         "map_locations": [

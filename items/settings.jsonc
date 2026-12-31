@@ -193,6 +193,13 @@
       }
     ]
   },
+  {
+    "name": "Shuffle Zora Pot Game",
+    "type": "toggle",
+    "img": "images/pack_settings/shuffles/shuffle_zora_pot_game_on.png",
+    "disabled_img": "images/pack_settings/shuffles/shuffle_zora_pot_game_off.png",
+    "codes": "shuffle_zora_pot_game"
+  },
 
   //Sanities
   {

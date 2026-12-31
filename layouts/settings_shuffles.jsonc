@@ -35,6 +35,11 @@
                   {
                     "type": "item",
                     "max_width": 260,
+                    "item": "shuffle_zora_pot_game"
+                  },
+                  {
+                    "type": "item",
+                    "max_width": 260,
                     "item": "shuffle_regional_maps"
                   },
                   {

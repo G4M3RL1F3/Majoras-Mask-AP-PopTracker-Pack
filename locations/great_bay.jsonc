@@ -176,7 +176,8 @@
           {
             "name": "Game Reward",
             "chest_unopened_img": "images/characters/zora.png",
-            "access_rules": ["zora"]
+            "access_rules": ["zora"],
+            "visibility_rules": ["shuffle_zora_pot_game"]
           }
         ],
         "map_locations": [

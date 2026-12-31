@@ -71,6 +71,11 @@
                   {
                     "type": "item",
                     "max_width": 260,
+                    "item": "shuffle_lottery"
+                  },
+                  {
+                    "type": "item",
+                    "max_width": 260,
                     "item": "shuffle_spiderhouse_reward"
                   },
                   {

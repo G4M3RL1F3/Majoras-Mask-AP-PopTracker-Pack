@@ -211,6 +211,13 @@
     "overlay_font_size": 40,
     "overlay_align": "center"
   },
+  {
+    "name": "Shuffle Lottery",
+    "type": "toggle",
+    "img": "images/pack_settings/shuffles/shuffle_lottery_on.png",
+    "disabled_img": "images/pack_settings/shuffles/shuffle_lottery_off.png",
+    "codes": "shuffle_lottery"
+  },
 
   //Sanities
   {

@@ -1,5 +1,13 @@
 //Create items to display them in pack settings. Codes are used in /layouts/settings.jsonc for linking.
 [
+  {
+    "name": "Automatic Map-Switching",
+    "type": "toggle",
+    "img": "images/auto_map_switching_on.png",
+    "disabled_img": "images/auto_map_switching_off.png",
+    "initial_active_state": true,
+    "codes": "auto_map_switching"
+  },
   //Game Options
   {
     "name": "Logic Difficulty",

@@ -361,14 +361,16 @@ function updateHint(hint, sections_to_update)
 end
 
 function onChangedRegion(key, current_region, old_region)
-    if AUTOTRACKER_ENABLE_DEBUG_LOGGING then
-        print(string.format("onChangedRegion: New scene ID: '%s'", current_region))
-    end
-    for _, tab in ipairs(TABS_MAPPING[current_region]) do
+    if has("auto_map_switching") then
         if AUTOTRACKER_ENABLE_DEBUG_LOGGING then
-            print(string.format("onChangedRegion: Activating tab: '%s'", tab))
+            print(string.format("onChangedRegion: New scene ID: '%s'", current_region))
         end
-        Tracker:UiHint("ActivateTab", tab)
+        for _, tab in ipairs(TABS_MAPPING[current_region]) do
+            if AUTOTRACKER_ENABLE_DEBUG_LOGGING then
+                print(string.format("onChangedRegion: Activating tab: '%s'", tab))
+            end
+            Tracker:UiHint("ActivateTab", tab)
+        end
     end
 end
 

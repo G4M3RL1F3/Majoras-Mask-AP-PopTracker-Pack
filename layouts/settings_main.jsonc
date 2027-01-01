@@ -21,6 +21,11 @@
                     "type": "item",
                     "max_width": 260,
                     "item": "moon_remains_required"
+                  },
+                  {
+                    "type": "item",
+                    "max_width": 260,
+                    "item": "auto_map_switching"
                   }
                 ]
               },

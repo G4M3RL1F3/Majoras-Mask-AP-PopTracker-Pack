@@ -270,7 +270,10 @@
               "easy_logic, bow, $baby_can_smack_hard, bosskey_wf",
               "normal_logic, bow, $can_smack, bosskey_wf",
               "normal_logic, bow, $can_smack, $boss_keys_vanilla",
-              "normal_logic, bow, $can_smack, odolwa, boss_warps_with_remains"
+              "normal_logic, bow, $can_smack, odolwa, boss_warps_with_remains",
+              "normal_logic, bow, fiercedeity, bosskey_wf",
+              "normal_logic, bow, fiercedeity, $boss_keys_vanilla",
+              "normal_logic, bow, fiercedeity, odolwa, boss_warps_with_remains"
             ]
           },
           {
